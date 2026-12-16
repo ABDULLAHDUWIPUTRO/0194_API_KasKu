@@ -14,6 +14,10 @@ app.get('/health', (req, res) => {
 
 app.use('/api/auth', authRoutes);
 
+const kategoriRoutes = require('./routes/kategori.routes');
+// ...
+app.use('/api/kategori', kategoriRoutes);
+
 app.use(notFoundHandler);
 app.use(errorHandler);
 
