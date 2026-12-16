@@ -18,6 +18,10 @@ const kategoriRoutes = require('./routes/kategori.routes');
 // ...
 app.use('/api/kategori', kategoriRoutes);
 
+const dompetRoutes = require('./routes/dompet.routes');
+// ...
+app.use('/api/dompet', dompetRoutes);
+
 app.use(notFoundHandler);
 app.use(errorHandler);
 
