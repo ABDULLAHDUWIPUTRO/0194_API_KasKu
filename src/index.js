@@ -37,6 +37,10 @@ const anggaranRoutes = require('./routes/anggaran.routes');
 // ...
 app.use('/api/anggaran', anggaranRoutes);
 
+const targetRoutes = require('./routes/target.routes');
+// ...
+app.use('/api/target', targetRoutes);
+
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => {
   console.log(`Server berjalan di http://localhost:${PORT}`);
