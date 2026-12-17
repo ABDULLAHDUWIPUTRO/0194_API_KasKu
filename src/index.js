@@ -25,6 +25,10 @@ app.use('/api/dompet', dompetRoutes);
 app.use(notFoundHandler);
 app.use(errorHandler);
 
+const transaksiRoutes = require('./routes/transaksi.routes');
+// ...
+app.use('/api/transaksi', transaksiRoutes);
+
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => {
   console.log(`Server berjalan di http://localhost:${PORT}`);
