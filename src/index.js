@@ -29,6 +29,10 @@ const transaksiRoutes = require('./routes/transaksi.routes');
 // ...
 app.use('/api/transaksi', transaksiRoutes);
 
+const ringkasanRoutes = require('./routes/ringkasan.routes');
+// ...
+app.use('/api/ringkasan', ringkasanRoutes);
+
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => {
   console.log(`Server berjalan di http://localhost:${PORT}`);
