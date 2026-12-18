@@ -22,6 +22,7 @@ function parseNonNegativeNumber(value) {
 
 function parsePositiveInt(value) {
   if (value === null || value === undefined || value === '') return null;
+  if (typeof value === 'string' && !/^\d+$/.test(value.trim())) return null;
   const num = Number(value);
   if (!Number.isInteger(num) || num <= 0) return null;
   return num;
